@@ -9,9 +9,9 @@ or
 
 `python challenges/manage.py runserver` inside the environment
 ## Tailwind
-To regenerate the css classes, run this from the root directory:
+To regenerate the css classes, run this from the `challenges` directory:
 ```
-./challenges/tailwindcss -i challenges/challenges_app/static/tailwind_input.css -o challenges/challenges_app/static/tailwind.css --watch
+./tailwindcss -i challenges_app/static/tailwind_input.css -o challenges_app/static/tailwind.css --watch
 
 ```
 ## Syncing problem sets
