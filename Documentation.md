@@ -9,13 +9,13 @@ or
 
 `python challenges/manage.py runserver` inside the environment
 ## Tailwind
-To regenerate the css classes, run this from the `challenges` directory:
+To regenerate the css classes, run this from the `alum-challenges/challenges` directory:
 ```
 ./tailwindcss -i challenges_app/static/tailwind_input.css -o challenges_app/static/tailwind.css --watch
 
 ```
 ## Syncing problem sets
-To sync problem sets, run this from the root directory:
+To sync problem sets, run this from the root `alum-challenges/` directory:
 ```
 python challenges/manage.py sync_problems
 ```
