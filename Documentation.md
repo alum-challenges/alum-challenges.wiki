@@ -1,6 +1,7 @@
 # Documentation
 ## Environment
 This project uses [Pipenv](https://pipenv.pypa.io/en/latest/). To add new packages, add it under `[packages]` in Pipfile, then run `pipenv sync`
+
 `pipenv shell` to get a shell of the environment
 
 `pipenv run server` to start the server
