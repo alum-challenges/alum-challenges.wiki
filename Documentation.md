@@ -20,3 +20,12 @@ To sync problem sets, run this from the root `alum-challenges/` directory:
 ```
 python challenges/manage.py sync_problems
 ```
+## Testing
+To run tests, execute this command from the root `alum-challenges` directory:
+```
+python challenges/manage.py test
+```
+* If you are new to this project and want to add your own tests, then you will be able to find necessary files in `alum-challenges/tests/` directory.
+* In order to add tests for template related functions, you can add them into `test_templates.py` file.
+* Additional files for testing purposes can be found in `tests_files` folder.
+* Make sure adding `test_` in front of every test file you have created directly in `alum-challenges/tests/` directory. 
