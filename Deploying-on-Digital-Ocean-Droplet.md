@@ -20,12 +20,11 @@ I set the default, no passphrase. Added the public key to the repository as a de
 ```sh
 git clone git@github.com:alum-challenges/alum-challenges.git
 cd alum-challenges
+git checkout production
 python -m pip install --upgrade pip
 python -m pip install --upgrade pipenv
 python -m pip install --upgrade Django
 python -m pipenv sync
-python -m pipenv run makemigrations
-python -m pipenv run migrate
 ```
 
 5. Delete and re-clone the problems repo:
@@ -44,4 +43,11 @@ python manage.py sync_problems
 python -m pipenv run test
 ```
 
-7. Install postgresql and try to get gunicorn and nginx working... WIP
+7. Install postgresql, set up DB. Obfuscated for security.
+8. Change database settings in `settings.py` to match the new database.
+9. Run:
+```sh
+python -m pipenv run makemigrations
+python -m pipenv run migrate
+python -m pipenv run test
+```
