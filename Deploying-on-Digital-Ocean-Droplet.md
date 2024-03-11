@@ -15,6 +15,7 @@ pyenv global 3.10.12
 ssh-keygen
 ```
 I set the default, no passphrase. Added the public key to the repository as a deployment key. This lets you clone the repo.
+
 4. Clone and set up the repo:
 ```sh
 git clone git@github.com:alum-challenges/alum-challenges.git
@@ -26,6 +27,7 @@ python -m pipenv sync
 python -m pipenv run makemigrations
 python -m pipenv run migrate
 ```
+
 5. Delete and re-clone the problems repo:
 ```sh
 cd
@@ -36,8 +38,10 @@ rm -rf problems
 git clone git@github.com:alum-challenges/problems.git
 python manage.py sync_problems
 ```
+
 6. Run the tests:
 ```sh
 python -m pipenv run test
 ```
+
 7. Install postgresql and try to get gunicorn and nginx working... WIP
